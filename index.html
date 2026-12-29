@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ne Yesem?</title>
+</head>
+<body style="text-align:center; font-family:sans-serif; margin-top:80px">
+  <h1>Bugün ne yesem?</h1>
+  <button onclick="sec()" style="font-size:20px">Seç bana</button>
+  <h2 id="sonuc"></h2>
+
+  <script>
+    const yemekler = ["Mercimek çorbası", "Ciğer", "Makarna", "Menemen", "Pilav"];
+
+    function sec() {
+      const sira = Math.floor(Math.random() * yemekler.length);
+      document.getElementById("sonuc").textContent = yemekler[sira];
+    }
+  </script>
+</body>
+</html>
